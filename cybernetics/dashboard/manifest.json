@@ -1,0 +1,9 @@
+{
+  "name": "agent-engineering-cybernetics",
+  "label": "Agent 工程控制论",
+  "description": "持久工程状态与受控启动",
+  "version": "1.0.0",
+  "tab": { "hidden": true },
+  "entry": "dist/index.js",
+  "api": "plugin_api.py"
+}

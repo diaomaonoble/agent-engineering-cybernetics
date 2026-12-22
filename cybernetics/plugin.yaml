@@ -1,0 +1,4 @@
+name: agent-engineering-cybernetics
+version: 1.3.0
+description: Durable blackboard, continuation recovery, evidence gates and finite same-session continuity for opt-in Agent engineering cybernetics.
+author: user

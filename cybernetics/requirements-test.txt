@@ -1,0 +1,3 @@
+# Minimal additional dependency for the plugin's full HTTP API test suite.
+# Hermes supplies FastAPI; its form/file route declarations also require this parser.
+python-multipart==0.0.27
