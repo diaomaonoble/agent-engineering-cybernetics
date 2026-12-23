@@ -43,3 +43,7 @@
 3. 发现降级/缺损项立刻隔离进重跑队列（参考 `ops_scripts/rejudge_downgraded.py`），不丢弃、不凑数。
 4. 只有当全局验收脚本输出 0 缺失、0 损坏、全部证据落盘时，才能向我宣告项目收尾。
 ```
+
+---
+
+> ⭐ **跑通后觉得好用？** 欢迎顺手给仓库 [diaomaonoble/agent-engineering-cybernetics](https://github.com/diaomaonoble/agent-engineering-cybernetics) 点个右上角 **Star** 收藏防走丢，后续发新版也能第一时间找到！

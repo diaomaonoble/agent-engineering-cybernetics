@@ -52,5 +52,10 @@ python -m unittest discover -s tests -p "test_blackboard.py" -v
 
 > **想让你的 AI 直接套用这套闭环控制系统跑大型多波次任务？** 复制 [PROMPTS_FOR_AI.md](./PROMPTS_FOR_AI.md) 里的提示词即可！
 
+## ⭐ 支持与交流
+
+如果这个工具帮你省下了时间，欢迎顺手点一下右上角的 **⭐ Star** 收藏防走丢，也让更多有需要的朋友看到！  
+遇到问题或有改进想法，欢迎直接提 [Issue](https://github.com/diaomaonoble/agent-engineering-cybernetics/issues) 或 PR。
+
 ## License
 MIT
